@@ -18,7 +18,7 @@ Para rodar o back-end e o front-end localmente, você precisará ter instalado:
 1. Abra o terminal do seu VS Code.
 2. Navegue até a pasta do back-end:
    ```bash
-   cd backend-ch-em-numeros
+   cd docs/Back-end
 
 ```
 
