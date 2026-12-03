@@ -1,4 +1,3 @@
-```markdown
 # 📱 App Mobile - CH em Números (Front-end)
 
 Este é o aplicativo mobile (front-end) do projeto de extensão **"Plataforma para Gestão, Visualização e Transparência de Indicadores Hospitalares"**, desenvolvido para apresentar de forma acessível e interativa os indicadores oficiais do relatório **"CH em Números"** do Complexo Hospitalar da UPE (CISAM, HUOC e PROCAPE).
