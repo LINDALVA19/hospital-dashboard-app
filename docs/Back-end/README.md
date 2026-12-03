@@ -16,7 +16,8 @@ Para rodar este projeto no seu computador, você precisará ter instalado:
 1. Abra o terminal do seu VS Code.
 2. Navegue até a pasta do projeto:
    ```bash
-   cd backend-ch-em-numeros
+   cd docs/Front-end
+   
    ```
 3. Instale todas as dependências (bibliotecas) necessárias:
    ```bash
