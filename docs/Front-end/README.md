@@ -24,15 +24,15 @@ Para rodar este projeto no seu computador, você precisará ter instalado:
 ```
 
 3. Instale todas as dependências (bibliotecas) necessárias:
-```bash
-npm install
+   ```bash
+   npm install
 
 ```
 
 
 4. Inicie o servidor de desenvolvimento do Expo:
-```bash
-npx expo start -c
+   ```bash
+   npx expo start -c
 
 ```
 
